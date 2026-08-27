@@ -9,9 +9,9 @@
 <footer class="gweb-footer footer-sticky">
     <div class="content footer-text has-text-centered">
         <div class="gweb-text-layout">
-            <p style="font-size: 15px;"><b>© 2025 Hotten Technology Group</b></p>
+            <p style="font-size: 15px;"><b>© 2026 Hotten Technology</b></p>
             <p style="font-size: 15px;" class="gweb-link-white">
-                <a href="https://github.com/gxorge/">github</a> &middot;
+                <a href="https://github.com/hotten-technology/">github</a> &middot;
                 <a href="https://hotten.uk">hotten.uk</a> &middot;
                 <a href="https://hotten.cloud">hotten.cloud</a> &middot;
                 <a href="/legal">legal</a>

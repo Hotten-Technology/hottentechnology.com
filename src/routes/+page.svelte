@@ -4,10 +4,10 @@
 </script>    
 
 <svelte:head>
-    <title>Hotten Technology Group</title>
+    <title>Hotten Technology</title>
 </svelte:head>
 
-<HeroTitle title="Hotten Technology Group"/>
+<HeroTitle title="Hotten Technology"/>
 <section class="content">
     <div class="gweb-text-layout">
         <p>
