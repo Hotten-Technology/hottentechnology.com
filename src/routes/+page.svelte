@@ -20,7 +20,7 @@
 
         <h2>Life Safety Systems</h2>
         <p class="gweb-link-black">
-            <a href="https://opfirellama.com">OP:FIRELLAMA</a> is an all-in-one platform for fire alarm compliance and monitoring. It covers a system's whole life, from design and installation through commissioning and monitoring.
+            <a href="https://opfirellama.com">OP:FIRELLAMA</a> is an all-in-one platform for fire alarm compliance and monitoring. It covers a system's whole life, from design and installation through to commissioning and monitoring.
         </p>    
     </div>
 </section>
