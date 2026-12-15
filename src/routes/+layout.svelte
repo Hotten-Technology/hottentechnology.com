@@ -10,6 +10,6 @@
 <Footer copyright="© 2026 Hotten Technology">
     <a href="https://github.com/hotten-technology/">github</a> &middot;
     <a href="https://hotten.uk">hotten.uk</a> &middot;
-    <a href="https://hotten.cloud">hotten.cloud</a> &middot;
+    <a href="https://opfirellama.com">opfirellama.com</a> &middot;
     <a href="/legal">legal</a>
 </Footer>

@@ -12,7 +12,7 @@
         <BackBreadcrum/>
         <br>
         <p>
-            This website is operated by Hotten Technology Group Limited ("Hotten Technology"), a company registered in England & Wales under number 16596937 whose registered office is Unit 29 Highcroft Industrial Estate Enterprise Road, Horndean, Waterlooville, United Kingdom, PO8 0BT. Hotten UK and Hotten Cloud are trading names of Hotten Technology.
+            This website is operated by Hotten Technology Group Limited ("Hotten Technology"), a company registered in England & Wales under number 16596937 whose registered office is Unit 29 Highcroft Industrial Estate Enterprise Road, Horndean, Waterlooville, United Kingdom, PO8 0BT. Hotten UK and Hotten Cloud are trading names of Hotten Technology. Open Protocol FIRELLAMA (OP:FIRELLAMA) is a product of Hotten Technology.
         </p>
 
         <h2>Privacy</h2>

@@ -10,17 +10,17 @@
 <section class="content">
     <div class="gweb-text-layout">
         <p>
-            Hotten Technology is an organisation providing computer and IT services in the UK. We currently operate two parent services:
+            Hotten Technology is an organisation providing computer/IT services and life safety systems in the UK.
         </p>
 
-        <h2>Hotten UK</h2>
+        <h2>Infrastructure</h2>
         <p class="gweb-link-black">
-            <a href="https://hotten.uk">Hotten UK</a> provides personal website hosting and design. Examples include <a href="https://george.hotten.uk">George's personal website</a> and his education related publishings.
+            <a href="https://hotten.uk">Hotten UK</a> and <a href="https://hotten.cloud">Hotten Cloud</a> provide infrastructure and web design for Hotten Technology services.
         </p>    
 
-        <h2>Hotten Cloud</h2>
+        <h2>Life Safety Systems</h2>
         <p class="gweb-link-black">
-            <a href="https://hotten.cloud">Hotten Cloud</a> provides the infrastructure used to host Hotten UK, alongside many services used by family and friends.
+            <a href="https://opfirellama.com">OP:FIRELLAMA</a> is an all-in-one platform for fire alarm compliance and monitoring. It covers a system's whole life, from design and installation through commissioning and monitoring.
         </p>    
     </div>
 </section>
